@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Shine Car Wash | Ceramic Coating &amp; Paint Correction in Savannah, Georgia</title>
+  <meta name="description" content="Auto Shine Car Wash in Savannah, Georgia — ceramic coating, paint correction, and full interior &amp; exterior auto detailing. Build your instant quote online." />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070709;
+      --bg-elevated: #0e0e13;
+      --bg-card: #13131a;
+      --bg-card-hover: #181822;
+      --text: #fafafa;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --accent: #d4af37;
+      --accent-light: #ecd078;
+      --accent-text: #09090b;
+      --accent-grad: linear-gradient(135deg, #ebd079 0%, #cfa434 100%);
+      --title-grad: linear-gradient(120deg, #fff5cf 0%, #e5c158 50%, #b88a1e 100%);
+      --accent-glow: rgba(212, 175, 55, 0.24);
+      --accent-soft: rgba(212, 175, 55, 0.12);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --border-accent: rgba(212, 175, 55, 0.38);
+      --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--text); }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    :focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; border-radius: 6px; }
+    .container { width: min(1220px, 92vw); margin: 0 auto; }
+
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; transition: background 0.3s var(--ease), border-color 0.3s var(--ease); border-bottom: 1px solid transparent; }
+    .nav.scrolled { background: rgba(7, 7, 9, 0.86); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom-color: var(--border); }
+    .nav-inner { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .brand-mark { width: 40px; height: 40px; border-radius: 10px; background: var(--accent-soft); border: 1px solid var(--border-accent); display: grid; place-items: center; color: var(--accent-light); flex-shrink: 0; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.1; white-space: nowrap; }
+    .brand-name { font-family: var(--font-display); font-weight: 800; font-size: 1rem; letter-spacing: 0.07em; text-transform: uppercase; white-space: nowrap; }
+    .brand-sub { font-family: var(--font-mono); font-size: 0.66rem; color: var(--accent-light); letter-spacing: 0.09em; text-transform: uppercase; margin-top: 2px; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 0.88rem; font-weight: 500; color: var(--text-secondary); white-space: nowrap; }
+    .nav-links a { transition: color 0.2s; white-space: nowrap; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .nav-phone { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary); padding: 8px 13px; border-radius: 999px; border: 1px solid var(--border); white-space: nowrap; transition: all 0.2s; }
+    .nav-phone:hover { border-color: var(--border-strong); color: var(--text); }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; font-weight: 600; font-size: 0.92rem; padding: 13px 24px; border-radius: 999px; transition: transform 0.2s var(--ease), box-shadow 0.25s var(--ease), background 0.2s; white-space: nowrap; }
+    .btn-primary { background: var(--accent-grad); color: var(--accent-text); box-shadow: 0 8px 28px -6px var(--accent-glow); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px -6px var(--accent-glow); }
+    .btn-secondary { background: rgba(255,255,255,0.05); color: var(--text); border: 1px solid var(--border-strong); backdrop-filter: blur(10px); }
+    .btn-secondary:hover { background: rgba(255,255,255,0.1); transform: translateY(-1px); }
+    .btn-sm { padding: 9px 17px; font-size: 0.84rem; }
+
+    .hero { position: relative; min-height: 100vh; min-height: 740px; display: flex; flex-direction: column; justify-content: center; padding: 118px 0 48px; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; z-index: -2; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 68% center; filter: contrast(1.06) brightness(0.86); transform: scale(1.02); }
+    .hero-overlay { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(7,7,9,0.96) 0%, rgba(7,7,9,0.82) 44%, rgba(7,7,9,0.34) 72%, rgba(7,7,9,0.52) 100%), linear-gradient(180deg, rgba(7,7,9,0.68) 0%, rgba(7,7,9,0.08) 28%, rgba(7,7,9,0.22) 72%, var(--bg) 100%); }
+    .hero-content { max-width: 660px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border-radius: 999px; background: var(--accent-soft); border: 1px solid var(--border-accent); color: var(--accent-light); font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 22px; }
+    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-light); box-shadow: 0 0 12px var(--accent); }
+    .hero h1 { font-family: var(--font-display); font-size: clamp(2.55rem, 5.2vw, 4.4rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.025em; margin-bottom: 20px; }
+    .hero h1 .accent-grad { background: var(--title-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero-sub { font-size: clamp(1rem, 1.35vw, 1.14rem); color: #d4d4d8; max-width: 560px; margin-bottom: 32px; line-height: 1.7; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 52px; }
+    .trust-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: auto; padding-top: 20px; }
+    .trust-card { background: rgba(14, 14, 19, 0.74); backdrop-filter: blur(14px); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+    .trust-val { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .trust-val .star { color: var(--accent-light); }
+    .trust-label { font-size: 0.82rem; color: var(--text-secondary); margin-top: 4px; }
+
+    section { position: relative; z-index: 1; padding: 98px 0; }
+    .section-head { max-width: 680px; margin-bottom: 48px; }
+    .section-kicker { font-family: var(--font-mono); font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-light); margin-bottom: 12px; display: inline-block; }
+    .section-title { font-family: var(--font-display); font-size: clamp(1.95rem, 3.5vw, 3rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .section-desc { color: var(--text-secondary); font-size: 1.02rem; line-height: 1.7; }
+
+    .correction-section { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-elevated) 50%, var(--bg) 100%); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .correction-grid { display: grid; grid-template-columns: 1.32fr 0.88fr; gap: 40px; align-items: center; }
+    .ba-wrapper { position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--border-strong); box-shadow: 0 30px 80px -20px rgba(0,0,0,0.85); aspect-ratio: 16/10; user-select: none; touch-action: pan-y; background: #0b0b0e; }
+    .ba-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .ba-before-clip { position: absolute; inset: 0; clip-path: inset(0 50% 0 0); }
+    .ba-divider { position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; background: linear-gradient(180deg, transparent, var(--accent-light), var(--accent), var(--accent-light), transparent); transform: translateX(-50%); pointer-events: none; z-index: 4; }
+    .ba-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 52px; height: 52px; border-radius: 50%; background: rgba(12,12,16,0.92); border: 2px solid var(--accent-light); box-shadow: 0 0 0 6px var(--accent-soft), 0 12px 28px rgba(0,0,0,0.7); display: grid; place-items: center; color: var(--accent-light); z-index: 5; pointer-events: none; }
+    .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; margin: 0; }
+    .ba-pill { position: absolute; top: 18px; padding: 7px 13px; border-radius: 999px; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; backdrop-filter: blur(12px); z-index: 3; pointer-events: none; }
+    .ba-pill.before { left: 18px; background: rgba(24,24,27,0.84); border: 1px solid rgba(255,255,255,0.18); color: #e4e4e7; }
+    .ba-pill.after { right: 18px; background: var(--accent-soft); border: 1px solid var(--border-accent); color: #fff; }
+    .ba-controls { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; font-size: 0.84rem; color: var(--text-secondary); }
+    .ba-presets { display: flex; gap: 8px; }
+    .ba-preset-btn { font-family: var(--font-mono); font-size: 0.74rem; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-secondary); transition: all 0.2s; }
+    .ba-preset-btn:hover, .ba-preset-btn.active { border-color: var(--border-accent); color: var(--accent-light); background: var(--accent-soft); }
+    .correction-copy { display: flex; flex-direction: column; gap: 20px; }
+    .spec-list { display: flex; flex-direction: column; gap: 14px; }
+    .spec-item { display: flex; gap: 14px; padding: 16px; border-radius: 14px; background: var(--bg-card); border: 1px solid var(--border); }
+    .spec-icon { width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px; background: var(--accent-soft); border: 1px solid var(--border-accent); display: grid; place-items: center; color: var(--accent-light); }
+    .spec-item h4 { font-family: var(--font-display); font-size: 1rem; margin-bottom: 3px; }
+    .spec-item p { font-size: 0.87rem; color: var(--text-secondary); line-height: 1.5; }
+    .mini-quote { border-left: 2px solid var(--accent); padding: 12px 16px; background: var(--accent-soft); border-radius: 0 12px 12px 0; font-size: 0.9rem; color: #e4e4e7; }
+    .mini-quote cite { display: block; font-style: normal; margin-top: 6px; font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-light); }
+
+    .estimator-shell { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 28px; align-items: start; }
+    .estimator-panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 30px; }
+    .step-label { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; margin-bottom: 14px; }
+    .step-num { width: 26px; height: 26px; border-radius: 50%; background: var(--accent-soft); border: 1px solid var(--border-accent); color: var(--accent-light); font-family: var(--font-mono); font-size: 0.78rem; display: grid; place-items: center; }
+    .option-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .option-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .choice-card { text-align: left; padding: 16px; border-radius: 14px; background: var(--bg-elevated); border: 1px solid var(--border); transition: all 0.2s var(--ease); display: flex; flex-direction: column; gap: 6px; }
+    .choice-card:hover { border-color: var(--border-strong); background: var(--bg-card-hover); transform: translateY(-1px); }
+    .choice-card.active { border-color: var(--accent); background: linear-gradient(145deg, var(--accent-soft), var(--bg-card)); box-shadow: 0 0 0 1px var(--border-accent); }
+    .choice-title { font-family: var(--font-display); font-weight: 600; font-size: 0.96rem; }
+    .choice-sub { font-size: 0.8rem; color: var(--text-secondary); line-height: 1.45; }
+    .choice-price { font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent-light); margin-top: auto; padding-top: 6px; }
+    .popular-tag { align-self: flex-start; font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-light); border: 1px solid var(--border-accent); margin-bottom: 2px; }
+    .addon-wrap { display: flex; flex-wrap: wrap; gap: 10px; }
+    .addon-chip { display: inline-flex; align-items: center; gap: 8px; padding: 10px 15px; border-radius: 999px; background: var(--bg-elevated); border: 1px solid var(--border); font-size: 0.85rem; color: #d4d4d8; transition: all 0.2s; }
+    .addon-chip.active { background: var(--accent-soft); border-color: var(--accent); color: #fff; }
+    .addon-chip .chip-cost { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-light); }
+
+    .summary-card { position: sticky; top: 96px; background: linear-gradient(180deg, var(--bg-card-hover) 0%, var(--bg-elevated) 100%); border: 1px solid var(--border-accent); border-radius: 22px; padding: 30px; box-shadow: 0 24px 60px -20px rgba(0,0,0,0.85); }
+    .summary-badge { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent-light); margin-bottom: 10px; display: block; }
+    .summary-price { font-family: var(--font-display); font-size: clamp(2.1rem, 3.2vw, 2.75rem); font-weight: 800; line-height: 1.1; margin-bottom: 6px; }
+    .summary-time { font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 20px; }
+    .summary-lines { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 16px 0; margin-bottom: 20px; display: flex; flex-direction: column; gap: 9px; font-size: 0.88rem; }
+    .summary-line { display: flex; justify-content: space-between; gap: 12px; color: #d4d4d8; }
+    .summary-line span:last-child { font-family: var(--font-mono); color: var(--text); }
+    .summary-includes { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 22px; font-size: 0.86rem; color: var(--text-secondary); }
+    .summary-includes li { display: flex; align-items: flex-start; gap: 9px; }
+    .summary-includes svg { color: var(--accent-light); flex-shrink: 0; margin-top: 2px; }
+    .summary-note { font-size: 0.78rem; color: var(--text-muted); text-align: center; margin-top: 12px; }
+
+    .services-bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
+    .bento-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; transition: border-color 0.25s, transform 0.25s var(--ease); }
+    .bento-card:hover { border-color: var(--border-accent); transform: translateY(-3px); }
+    .span-7 { grid-column: span 7; }
+    .span-5 { grid-column: span 5; }
+    .span-4 { grid-column: span 4; }
+    .bento-featured { padding: 0; min-height: 350px; display: grid; grid-template-columns: 1fr 1fr; }
+    .bento-featured-copy { padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+    .bento-featured-img { position: relative; min-height: 250px; }
+    .bento-featured-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .bento-tag { font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-light); margin-bottom: 10px; display: inline-block; }
+    .bento-card h3 { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; margin-bottom: 10px; }
+    .bento-card p { font-size: 0.91rem; color: var(--text-secondary); line-height: 1.65; }
+    .bento-meta { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-light); }
+
+    .reviews-section { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-elevated) 100%); border-top: 1px solid var(--border); }
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .review-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 14px; }
+    .review-card.highlight { border-color: var(--border-accent); background: linear-gradient(160deg, var(--accent-soft), var(--bg-card)); }
+    .stars { display: flex; gap: 3px; color: var(--accent-light); }
+    .review-body { font-size: 0.93rem; color: #e4e4e7; line-height: 1.7; flex: 1; }
+    .review-author { display: flex; align-items: center; justify-content: space-between; padding-top: 14px; border-top: 1px solid var(--border); }
+    .author-name { font-weight: 600; font-size: 0.9rem; }
+    .author-loc { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted); }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 34px; }
+    .info-card, .form-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 22px; padding: 34px; }
+    .info-card { display: flex; flex-direction: column; justify-content: space-between; gap: 26px; }
+    .info-rows { display: flex; flex-direction: column; gap: 16px; }
+    .info-row { display: flex; gap: 14px; align-items: flex-start; }
+    .info-row strong { display: block; font-size: 0.95rem; margin-bottom: 2px; }
+    .info-row span { font-size: 0.88rem; color: var(--text-secondary); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 0.82rem; font-weight: 500; color: var(--text-secondary); }
+    .field input, .field select, .field textarea { width: 100%; background: var(--bg-elevated); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; color: var(--text); font-family: inherit; font-size: 0.92rem; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+    .form-success { display: none; padding: 18px; border-radius: 14px; background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.35); color: #dcfce7; font-size: 0.9rem; margin-top: 14px; }
+
+    .site-footer { border-top: 1px solid var(--border); padding: 36px 0 92px; color: var(--text-muted); font-size: 0.85rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    .social-links { display: flex; gap: 12px; }
+    .social-links a { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-secondary); }
+    .social-links a:hover { border-color: var(--border-accent); color: var(--accent-light); }
+
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.78); backdrop-filter: blur(10px); z-index: 200; display: none; place-items: center; padding: 20px; }
+    .modal-backdrop.open { display: grid; }
+    .modal-box { width: min(560px, 100%); background: var(--bg-card); border: 1px solid var(--border-accent); border-radius: 22px; padding: 30px; position: relative; }
+    .modal-close { position: absolute; top: 18px; right: 18px; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.06); display: grid; place-items: center; color: var(--text-secondary); }
+    .modal-summary-pill { margin: 14px 0 20px; padding: 14px 16px; border-radius: 12px; background: var(--accent-soft); border: 1px solid var(--border-accent); font-family: var(--font-mono); font-size: 0.8rem; color: #fff; line-height: 1.55; }
+
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 120; background: rgba(10,10,14,0.95); backdrop-filter: blur(16px); border-top: 1px solid var(--border-strong); padding: 12px 16px; gap: 10px; }
+    .mobile-bar .btn { flex: 1; padding: 12px 14px; font-size: 0.88rem; }
+
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+    @media (max-width: 1024px) {
+      .nav-links { display: none; }
+      .trust-strip { grid-template-columns: repeat(2, 1fr); }
+      .correction-grid, .estimator-shell, .contact-grid { grid-template-columns: 1fr; }
+      .summary-card { position: static; }
+      .span-7, .span-5, .span-4 { grid-column: span 12; }
+      .bento-featured { grid-template-columns: 1fr; }
+      .reviews-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .nav-phone { display: none; }
+      .option-grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .option-grid-2, .form-grid, .reviews-grid { grid-template-columns: 1fr; }
+      .estimator-panel, .summary-card, .info-card, .form-card { padding: 22px; }
+      section { padding: 70px 0; }
+      .mobile-bar { display: flex; }
+      .hero { min-height: auto; padding: 108px 0 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav" id="mainNav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Auto Shine Car Wash Home">
+        <span class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Auto Shine Car Wash</span>
+          <span class="brand-sub">Savannah, Georgia &bull; Concours Craft</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#correction">Paint Correction</a>
+        <a href="#estimator">Instant Quote</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:9127543825" class="nav-phone">(912) 754-3825</a>
+        <a href="#estimator" class="btn btn-primary btn-sm">Instant Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="../shared-assets/hero-car.jpg" alt="Auto Shine Car Wash luxury ceramic coating studio in Savannah, Georgia" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>Savannah, Georgia 31410 &bull; Precision Auto Care</div>
+          <h1>Concours Gloss.<br /><span class="accent-grad">Savannah Craftsmanship.</span></h1>
+          <p class="hero-sub">From multi-stage paint correction and long-term ceramic protection to surgical interior restoration — Auto Shine Car Wash delivers showroom-grade gloss and protection across Savannah, Georgia.</p>
+          <div class="hero-ctas">
+            <a href="#estimator" class="btn btn-primary">Build Your Instant Quote &rarr;</a>
+            <a href="tel:9127543825" class="btn btn-secondary">Call (912) 754-3825</a>
+          </div>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-card"><div class="trust-val">Pro Grade</div><div class="trust-label">Trusted Across Savannah, Georgia</div></div>
+          <div class="trust-card"><div class="trust-val">100%</div><div class="trust-label">Panel-by-Panel Inspection Guarantee</div></div>
+          <div class="trust-card"><div class="trust-val">2-Stage</div><div class="trust-label">Swirl &amp; UV Oxidation Correction</div></div>
+          <div class="trust-card"><div class="trust-val">Fast Quote</div><div class="trust-label">Mon – Sat: 9:00 AM – 6:00 PM</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="correction-section" id="correction">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Paint Correction &amp; Ceramic Protection</span>
+          <h2 class="section-title">Swirl Marks &amp; UV Haze &mdash; Restored to Liquid Mirror Gloss.</h2>
+          <p class="section-desc">Drag the slider to compare daily-driver clear-coat swirl marks against multi-stage machine paint correction locked under hydrophobic ceramic protection.</p>
+        </div>
+        <div class="correction-grid reveal">
+          <div>
+            <div class="ba-wrapper" id="baContainer">
+              <img class="ba-img" src="../shared-assets/paint-after.jpg" alt="After multi-stage paint correction and ceramic coating" />
+              <div class="ba-before-clip" id="baBeforeClip">
+                <img class="ba-img" src="../shared-assets/paint-before.jpg" alt="Before paint correction showing circular swirl marks" />
+              </div>
+              <span class="ba-pill before">Before &bull; Swirls &amp; Haze</span>
+              <span class="ba-pill after">After &bull; Corrected + Ceramic</span>
+              <div class="ba-divider" id="baDivider"></div>
+              <div class="ba-handle" id="baHandle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18-6-6 6-6"/><path d="m15 6 6 6-6 6"/></svg>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" id="baSlider" aria-label="Compare paint before and after correction" />
+            </div>
+            <div class="ba-controls">
+              <span>Slide left or right to inspect mirror clarity</span>
+              <div class="ba-presets">
+                <button type="button" class="ba-preset-btn" data-ba="88">Before</button>
+                <button type="button" class="ba-preset-btn active" data-ba="50">50 / 50</button>
+                <button type="button" class="ba-preset-btn" data-ba="12">Full Gloss</button>
+              </div>
+            </div>
+          </div>
+          <div class="correction-copy">
+            <div class="spec-list">
+              <div class="spec-item"><div class="spec-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg></div><div><h4>85%&ndash;95% Swirl &amp; Haze Removal</h4><p>Machine compounding and jeweling polish tailored to your clear-coat &mdash; never hiding defects with wash-off glazes.</p></div></div>
+              <div class="spec-item"><div class="spec-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div><div><h4>Hydrophobic UV Defense</h4><p>Built for harsh sun, road film, and storms. Water and dirt sheet right off for effortless washes.</p></div></div>
+              <div class="spec-item"><div class="spec-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h4>100% Inspection Standard</h4><p>Every panel is verified under LED swirl-finder lights with you before handoff.</p></div></div>
+            </div>
+            <blockquote class="mini-quote">&ldquo;Every vehicle leaves under dedicated LED inspection lighting — zero wax fillers, zero rushed corners, 100% transparent pricing.&rdquo;<cite>&mdash; AUTO SHINE CAR WASH &bull; SAVANNAH, GEORGIA</cite></blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimator">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Transparent Pricing Estimator</span>
+          <h2 class="section-title">Build Your Custom Quote in 15 Seconds.</h2>
+          <p class="section-desc">Choose your vehicle size, core package, and optional upgrades for an instant estimate &mdash; zero obligation.</p>
+        </div>
+        <div class="estimator-shell reveal">
+          <div class="estimator-panel">
+            <div>
+              <div class="step-label"><span class="step-num">1</span> Vehicle Size</div>
+              <div class="option-grid-4" id="vehicleGroup">
+                <button type="button" class="choice-card active" data-mult="1.0" data-label="Coupe / Sedan"><span class="choice-title">Coupe / Sedan</span><span class="choice-sub">2&ndash;4 door cars</span><span class="choice-price">Base rate</span></button>
+                <button type="button" class="choice-card" data-mult="1.2" data-label="SUV / Crossover"><span class="choice-title">SUV / Crossover</span><span class="choice-sub">2 &amp; 3-row SUVs</span><span class="choice-price">+20% size</span></button>
+                <button type="button" class="choice-card" data-mult="1.35" data-label="Full-Size Truck / Van"><span class="choice-title">Truck / Van</span><span class="choice-sub">F-150, Ram, Sprinter</span><span class="choice-price">+35% size</span></button>
+                <button type="button" class="choice-card" data-mult="1.5" data-label="Specialty / Exotic / RV"><span class="choice-title">Exotic / Oversize</span><span class="choice-sub">Specialty care</span><span class="choice-price">+50%</span></button>
+              </div>
+            </div>
+            <div>
+              <div class="step-label"><span class="step-num">2</span> Core Package</div>
+              <div class="option-grid-2" id="packageGroup">
+                <button type="button" class="choice-card" data-pkg="full" data-min="220" data-max="280" data-time="3–4 hrs" data-label="Showroom Full Detail"><span class="choice-title">Showroom Full Detail</span><span class="choice-sub">Foam bath, clay decon, glossy sealant, deep interior steam &amp; extraction.</span><span class="choice-price">From $220</span></button>
+                <button type="button" class="choice-card active" data-pkg="ceramic" data-min="690" data-max="890" data-time="1 full day" data-label="Ceramic Coating Flagship"><span class="popular-tag">Most Popular</span><span class="choice-title">Ceramic Coating Flagship</span><span class="choice-sub">Decontamination, gloss enhancement polish &amp; multi-year hydrophobic ceramic shield.</span><span class="choice-price">From $690</span></button>
+                <button type="button" class="choice-card" data-pkg="correction" data-min="480" data-max="650" data-time="5–7 hrs" data-label="2-Stage Paint Correction"><span class="choice-title">2-Stage Paint Correction</span><span class="choice-sub">Heavy swirl, scratch &amp; sun-oxidation removal plus jeweling polish.</span><span class="choice-price">From $480</span></button>
+                <button type="button" class="choice-card" data-pkg="interior" data-min="165" data-max="225" data-time="2.5–3.5 hrs" data-label="Interior Reset & Shampoo"><span class="choice-title">Interior Reset &amp; Shampoo</span><span class="choice-sub">Hot-water seat/carpet extraction, matte leather conditioning &amp; crevice reset.</span><span class="choice-price">From $165</span></button>
+              </div>
+            </div>
+            <div>
+              <div class="step-label"><span class="step-num">3</span> Optional Upgrades</div>
+              <div class="addon-wrap" id="addonGroup">
+                <button type="button" class="addon-chip" data-addon="Heavy Pet Hair Extraction" data-cost="65">Heavy Pet Hair Extraction <span class="chip-cost">+$65</span></button>
+                <button type="button" class="addon-chip" data-addon="Headlight Restoration" data-cost="75">Headlight Restoration <span class="chip-cost">+$75</span></button>
+                <button type="button" class="addon-chip" data-addon="Glass Ceramic Sealant" data-cost="85">Glass Ceramic Sealant <span class="chip-cost">+$85</span></button>
+                <button type="button" class="addon-chip" data-addon="Engine Bay Detail" data-cost="60">Engine Bay Detail <span class="chip-cost">+$60</span></button>
+              </div>
+            </div>
+          </div>
+          <aside class="summary-card" aria-live="polite">
+            <span class="summary-badge">Your Instant Estimate</span>
+            <div class="summary-price" id="estRange">$690 – $890</div>
+            <div class="summary-time" id="estTime">Estimated time: 1 full day</div>
+            <div class="summary-lines" id="estBreakdown"></div>
+            <ul class="summary-includes" id="estIncludes"></ul>
+            <button type="button" class="btn btn-primary" style="width:100%" id="openQuoteModal">Lock In This Quote &amp; Book &rarr;</button>
+            <p class="summary-note">No deposit required &bull; Final price confirmed on quick visual check.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Signature Services</span>
+          <h2 class="section-title">Every Surface. Zero Shortcuts.</h2>
+          <p class="section-desc">Tailored care programs engineered for Savannah, Georgia drivers who expect genuine craftsmanship.</p>
+        </div>
+        <div class="services-bento reveal">
+          <article class="bento-card bento-featured span-7">
+            <div class="bento-featured-copy">
+              <div><span class="bento-tag">Interior Craftsmanship</span><h3>Deep Interior Reset &amp; Leather Conditioning</h3><p>Surgical carpet &amp; seat extraction, total pet-hair removal, and dry factory-matte leather nourishment with zero greasy residue.</p></div>
+              <div class="bento-meta"><span>Full Cabin Sanitization</span><a href="#estimator">Estimate &rarr;</a></div>
+            </div>
+            <div class="bento-featured-img"><img src="../shared-assets/interior-detail.jpg" alt="Spotless matte black leather luxury car interior" /></div>
+          </article>
+          <article class="bento-card span-5">
+            <div><span class="bento-tag">Long-Term Armor</span><h3>Ceramic Coating &amp; Paint Correction</h3><p>Remove years of automatic-wash swirls and lock in deep mirror gloss with hydrophobic ceramic protection engineered for daily driving.</p></div>
+            <div class="bento-meta"><span>1-Stage &amp; 2-Stage Options</span><a href="#correction">Inspect Slider &rarr;</a></div>
+          </article>
+          <article class="bento-card span-4">
+            <div><span class="bento-tag">Specialty Care</span><h3>Headlight &amp; Trim Restoration</h3><p>Restore yellowed, hazy lenses and faded exterior plastics back to crisp factory clarity with UV ceramic protection.</p></div>
+            <div class="bento-meta"><span>Custom Packages</span><a href="#contact">Inquire &rarr;</a></div>
+          </article>
+          <article class="bento-card span-4">
+            <div><span class="bento-tag">Gloss Maintenance</span><h3>Clay Bar, Polish &amp; Wax</h3><p>Strip embedded brake dust and fallout with gentle clay decontamination followed by slick high-gloss protection.</p></div>
+            <div class="bento-meta"><span>Maintenance Plans</span><a href="#estimator">Estimate &rarr;</a></div>
+          </article>
+          <article class="bento-card span-4">
+            <div><span class="bento-tag">All Services</span><h3>Complete Menu</h3><p>Interior &amp; Exterior Detailing • Deep Pet Hair Removal &amp; Shampoo • Clay Bar, Polish &amp; Wax.</p></div>
+            <div class="bento-meta"><span>Savannah, Georgia</span><a href="#contact">Book Now &rarr;</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Craftsmanship Guarantee</span>
+            <h2 class="section-title">Why Enthusiasts Across Savannah, Georgia Choose Auto Shine Car Wash.</h2>
+            <p class="section-desc">Built on professional-grade chemistry, safe wash techniques, and panel-by-panel LED inspection before handoff.</p>
+          </div>
+          <div class="reviews-grid reveal">
+            <article class="review-card highlight">
+              <span class="bento-tag">01 &bull; Inspection Standard</span>
+              <h3>LED Panel-by-Panel Walkthrough</h3>
+              <p class="review-body">We inspect clear-coat clarity, trim lines, and interior stitching with you under high-CRI lighting before you drive off.</p>
+            </article>
+            <article class="review-card">
+              <span class="bento-tag">02 &bull; Safe Chemistry</span>
+              <h3>pH-Neutral &amp; Factory-Matte Finishes</h3>
+              <p class="review-body">Zero greasy silicone dressings or harsh tunnel brushes. Leather stays dry, supple, and OEM-matte; paint stays swirl-free.</p>
+            </article>
+            <article class="review-card">
+              <span class="bento-tag">03 &bull; Honest Pricing</span>
+              <h3>Zero Surprise Upcharges</h3>
+              <p class="review-body">Transparent package ranges upfront via our online estimator, confirmed clearly before work begins.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div class="info-card">
+            <div>
+              <span class="section-kicker">Book Directly</span>
+              <h2 class="section-title" style="font-size:2.1rem;">Ready for a Showroom Reset?</h2>
+              <p class="section-desc" style="font-size:0.94rem;">Send your vehicle details and goals for a fast, honest evaluation from Auto Shine Car Wash.</p>
+            </div>
+            <div class="info-rows">
+              <div class="info-row"><div class="spec-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><strong>Call or Text</strong><span><a href="tel:9127543825">(912) 754-3825</a></span></div></div>
+              <div class="info-row"><div class="spec-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><div><strong>Email</strong><span><a href="mailto:lancec@colemancarwashconcepts.com">lancec@colemancarwashconcepts.com</a></span></div></div>
+              <div class="info-row"><div class="spec-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><strong>Hours &bull; Savannah, Georgia</strong><span>Mon – Sat: 9:00 AM – 6:00 PM</span></div></div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3 style="font-family:var(--font-display);font-size:1.45rem;margin-bottom:6px;">Request Your Appointment</h3>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:20px;">Fast direct response during business hours.</p>
+            <form id="contactForm" >
+              
+              <div class="form-grid">
+                <div class="field"><label for="cName">Name *</label><input id="cName" name="name" type="text" required placeholder="Alex Rivera" /></div>
+                <div class="field"><label for="cPhone">Phone *</label><input id="cPhone" name="phone" type="tel" required placeholder="(912) 754-3825" /></div>
+                <div class="field"><label for="cEmail">Email *</label><input id="cEmail" name="email" type="email" required placeholder="you@example.com" /></div>
+                <div class="field"><label for="cVehicle">Vehicle Make &amp; Model</label><input id="cVehicle" name="vehicle" type="text" placeholder="2023 Porsche Macan / F-150" /></div>
+                <div class="field full"><label for="cService">Primary Service</label><select id="cService" name="service"><option>Interior &amp; Exterior Detailing</option>
+<option>Deep Pet Hair Removal &amp; Shampoo</option>
+<option>Clay Bar, Polish &amp; Wax</option></select></div>
+                <div class="field full"><label for="cMsg">Notes</label><textarea id="cMsg" name="message" rows="3" placeholder="Preferred day, swirls, pet hair, etc."></textarea></div>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%">Send Appointment Request</button>
+              <div class="form-success" id="contactSuccess"><strong>Preview Mode Confirmation:</strong> Upon launch, this appointment request routes straight to <strong>lancec@colemancarwashconcepts.com</strong>.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Auto Shine Car Wash &bull; Savannah, Georgia 31410</div>
+      <div class="social-links">
+        
+        <a href="https://facebook.com/autoshinecarwashBORO" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a href="tel:9127543825" class="btn btn-secondary">Call (912) 754-3825</a>
+    <a href="#estimator" class="btn btn-primary">Instant Quote</a>
+  </div>
+
+  <div class="modal-backdrop" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+      <span class="section-kicker" style="margin-bottom:4px;">Lock In Estimate</span>
+      <h3 id="modalHeading" style="font-family:var(--font-display);font-size:1.5rem;">Book With Auto Shine Car Wash</h3>
+      <div class="modal-summary-pill" id="modalSummaryText"></div>
+      <form id="modalForm" >
+        
+        <input type="hidden" name="quote_summary" id="modalHiddenQuote" />
+        <div class="form-grid">
+          <div class="field"><label for="mName">Full Name *</label><input id="mName" name="name" type="text" required /></div>
+          <div class="field"><label for="mPhone">Phone *</label><input id="mPhone" name="phone" type="tel" required /></div>
+          <div class="field full"><label for="mCar">Vehicle &amp; Preferred Date</label><input id="mCar" name="vehicle" type="text" placeholder="e.g., 2023 BMW M3 — Friday morning" /></div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Confirm Free Quote Request</button>
+        <div class="form-success" id="modalSuccess"><strong>Preview Mode Confirmation:</strong> Upon launch, this appointment request routes straight to <strong>lancec@colemancarwashconcepts.com</strong>.</div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 30), { passive: true });
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+    const baSlider = document.getElementById('baSlider');
+    const baClip = document.getElementById('baBeforeClip');
+    const baDivider = document.getElementById('baDivider');
+    const baHandle = document.getElementById('baHandle');
+    const baBtns = document.querySelectorAll('.ba-preset-btn');
+    function setSlider(v) {
+      const c = Math.max(0, Math.min(100, Number(v)));
+      baSlider.value = c;
+      baClip.style.clipPath = 'inset(0 ' + (100 - c) + '% 0 0)';
+      baDivider.style.left = c + '%';
+      baHandle.style.left = c + '%';
+      baBtns.forEach((b) => b.classList.toggle('active', Number(b.dataset.ba) === c));
+    }
+    baSlider.addEventListener('input', (e) => setSlider(e.target.value));
+    baBtns.forEach((b) => b.addEventListener('click', () => setSlider(b.dataset.ba)));
+
+    const st = { vehicle: 'Coupe / Sedan', mult: 1.0, pkgKey: 'ceramic', pkg: 'Ceramic Coating Flagship', min: 690, max: 890, time: '1 full day', addons: new Map() };
+    const inc = {
+      full: ['pH-neutral foam bath & hand wash', 'Clay decontamination & gloss sealant', 'Deep steam, carpet & seat extraction'],
+      ceramic: ['Iron & clay decon + gloss enhancement polish', 'Multi-year hydrophobic ceramic coating', 'LED inspection walkthrough'],
+      correction: ['2-stage swirl & oxidation compounding', 'Jeweling machine polish for liquid clarity', 'Polymer paint protection sealant'],
+      interior: ['Hot-water carpet & seat extraction', 'Factory-matte leather conditioning', 'Air-purge crevice blast & glass']
+    };
+    const r5 = (n) => Math.round(n / 5) * 5;
+    function renderEst() {
+      let add = 0; st.addons.forEach((c) => { add += c; });
+      const lo = r5(st.min * st.mult) + add, hi = r5(st.max * st.mult) + add;
+      document.getElementById('estRange').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
+      document.getElementById('estTime').textContent = 'Estimated time: ' + st.time;
+      let html = '<div class="summary-line"><span>Vehicle Size</span><span>' + st.vehicle + '</span></div><div class="summary-line"><span>Package</span><span>' + st.pkg + '</span></div>';
+      st.addons.forEach((c, k) => { html += '<div class="summary-line"><span>' + k + '</span><span>+$' + c + '</span></div>'; });
+      document.getElementById('estBreakdown').innerHTML = html;
+      const chk = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>';
+      document.getElementById('estIncludes').innerHTML = (inc[st.pkgKey] || []).map((x) => '<li>' + chk + '<span>' + x + '</span></li>').join('');
+    }
+    document.querySelectorAll('#vehicleGroup .choice-card').forEach((b) => b.addEventListener('click', () => {
+      document.querySelectorAll('#vehicleGroup .choice-card').forEach((x) => x.classList.remove('active'));
+      b.classList.add('active'); st.vehicle = b.dataset.label; st.mult = parseFloat(b.dataset.mult); renderEst();
+    }));
+    document.querySelectorAll('#packageGroup .choice-card').forEach((b) => b.addEventListener('click', () => {
+      document.querySelectorAll('#packageGroup .choice-card').forEach((x) => x.classList.remove('active'));
+      b.classList.add('active'); st.pkgKey = b.dataset.pkg; st.pkg = b.dataset.label; st.min = Number(b.dataset.min); st.max = Number(b.dataset.max); st.time = b.dataset.time; renderEst();
+    }));
+    document.querySelectorAll('#addonGroup .addon-chip').forEach((c) => c.addEventListener('click', () => {
+      const k = c.dataset.addon, v = Number(c.dataset.cost);
+      if (st.addons.has(k)) { st.addons.delete(k); c.classList.remove('active'); } else { st.addons.set(k, v); c.classList.add('active'); }
+      renderEst();
+    }));
+    renderEst();
+
+    const modal = document.getElementById('quoteModal');
+    document.getElementById('openQuoteModal').addEventListener('click', () => {
+      const summary = st.pkg + ' (' + st.vehicle + ') | Add-ons: ' + ([...st.addons.keys()].join(', ') || 'None') + ' | Est: ' + document.getElementById('estRange').textContent;
+      document.getElementById('modalSummaryText').textContent = summary;
+      document.getElementById('modalHiddenQuote').value = summary;
+      document.getElementById('modalSuccess').style.display = 'none';
+      modal.classList.add('open');
+    });
+    document.getElementById('closeModal').addEventListener('click', () => modal.classList.remove('open'));
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.classList.remove('open'); });
+
+    const isPreviewMode = true;
+    if (isPreviewMode) {
+      document.getElementById('contactForm').addEventListener('submit', (e) => { e.preventDefault(); document.getElementById('contactSuccess').style.display = 'block'; });
+      document.getElementById('modalForm').addEventListener('submit', (e) => { e.preventDefault(); document.getElementById('modalSuccess').style.display = 'block'; });
+    }
+  </script>
+</body>
+</html>
